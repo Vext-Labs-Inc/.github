@@ -1,0 +1,41 @@
+# Vext Labs
+
+**We build JUWEL, a personal AI.** [juwel.ai](https://juwel.ai) · [vextlabs.ai](https://vextlabs.ai)
+
+JUWEL is a personal AI: one assistant that does things for you when you talk to it, and
+that remembers you. It is in beta at [juwel.ai](https://juwel.ai), with a Mac app.
+We are open-sourcing JUWEL the product, version 6 and later, here on GitHub. The model
+behind it stays closed: its weights, training and data are not part of the release.
+
+Nothing from that release is published yet. Repositories appear here only after a
+security review of the code that runs live.
+
+## What is public today
+
+| Repository | What it is |
+|---|---|
+| [`juwel-zip`](https://github.com/Vext-Labs-Inc/juwel-zip) | A lossless file compressor driven by a small neural model. Preregistered and independently reviewed: 36–52% smaller than `xz` on 3 of 3 test files, with the model not counted. The write-up says what it does not show. Apache-2.0 |
+| [`juwel-results`](https://github.com/Vext-Labs-Inc/juwel-results) | Measured results with receipts. Each note says what the result does not show. CC BY 4.0 |
+| [`juwel-os-v2-shell`](https://github.com/Vext-Labs-Inc/juwel-os-v2-shell) | The JUWEL OS v2.0 shell, retired in 2026: a chat panel, a workflow canvas and a receipt strip, runnable on a simulated driver. MIT |
+| [`theron-agent-sdk`](https://github.com/Vext-Labs-Inc/theron-agent-sdk) | An open-source agent SDK: a council of domain specialists, deterministic verifier kernels, and signed integrations. Any model, any provider. MIT |
+| [`vext-shield`](https://github.com/Vext-Labs-Inc/vext-shield) | A detection suite for prompt injection and related attacks on AI agent skills. MIT |
+| [`vext-pentest-7b`](https://github.com/Vext-Labs-Inc/vext-pentest-7b) | An older 7B model for penetration-testing workflows. Archived. Apache-2.0 |
+| [`stoa-spec`](https://github.com/Vext-Labs-Inc/stoa-spec) and the `stoa-*` repositories | Stoa, an open specification for agent-readable SaaS, with its SDK, bus, edge, graph, identity and conformance packages. Archived, kept for reference. Spec CC BY 4.0, code Apache-2.0 |
+| [`wifipineapplepager-themes`](https://github.com/Vext-Labs-Inc/wifipineapplepager-themes) | A fork of the Hak5 theme repository. Archived |
+
+## Research
+
+We publish measured results, negative ones included, and we say what each one does not
+show.
+
+- Notes with receipts: [`juwel-results`](https://github.com/Vext-Labs-Inc/juwel-results)
+  and the [`juwel-zip`](https://github.com/Vext-Labs-Inc/juwel-zip) preregistration and review.
+- Preprints with DOIs, CC BY 4.0: the
+  [Vext Labs community on Zenodo](https://zenodo.org/communities/vext-labs).
+- More at [vextlabs.ai/research](https://vextlabs.ai/research).
+
+## Contact
+
+Write to **juwel@vextlabs.ai**. It is the one inbox listed on
+[vextlabs.ai/contact](https://vextlabs.ai/contact). For a bug or a question about code
+here, open an issue on that repository.
