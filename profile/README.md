@@ -20,7 +20,11 @@ security review of the code that runs live.
 | [`theron-agent-sdk`](https://github.com/Vext-Labs-Inc/theron-agent-sdk) | An open-source agent SDK: a council of domain specialists, deterministic verifier kernels, and signed integrations. Any model, any provider. MIT |
 | [`vext-shield`](https://github.com/Vext-Labs-Inc/vext-shield) | A detection suite for prompt injection and related attacks on AI agent skills. MIT |
 | [`vext-pentest-7b`](https://github.com/Vext-Labs-Inc/vext-pentest-7b) | An older 7B model for penetration-testing workflows. Archived. Apache-2.0 |
-| [`stoa-spec`](https://github.com/Vext-Labs-Inc/stoa-spec) and the `stoa-*` repositories | Stoa, an open specification for agent-readable SaaS, with its SDK, bus, edge, graph, identity and conformance packages. Archived, kept for reference. Spec CC BY 4.0, code Apache-2.0 |
+| [`stoa`](https://github.com/Vext-Labs-Inc/stoa) | Stoa, an open specification for agent-readable SaaS, in one repository: the spec, runtime, SDKs, conformance suite and registry. Spec CC BY 4.0, code Apache-2.0 |
+| [`research`](https://github.com/Vext-Labs-Inc/research) | Preprints with their LaTeX sources, figure code and experiment ledger. Papers and data CC BY 4.0, scripts Apache-2.0 |
+| [`games`](https://github.com/Vext-Labs-Inc/games) | Browser and Godot game prototypes: Witchygame, SANDGAME and the Witchkind prototypes. MIT code, CC0 assets credited |
+| [`securityflash_frontend`](https://github.com/Vext-Labs-Inc/securityflash_frontend) | The front end of an earlier security product. It needs a back end that is not included. For use only on systems you own or may test. MIT |
+| [`stoa-spec`](https://github.com/Vext-Labs-Inc/stoa-spec) and the `stoa-*` repositories | The earlier Stoa repositories (spec, SDK, bus, edge, graph, identity, conformance). Archived stubs that point to `stoa`. Spec CC BY 4.0, code Apache-2.0 |
 | [`wifipineapplepager-themes`](https://github.com/Vext-Labs-Inc/wifipineapplepager-themes) | A fork of the Hak5 theme repository. Archived |
 
 ## Research
